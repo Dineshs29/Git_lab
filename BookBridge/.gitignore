@@ -1,0 +1,20 @@
+# Runtime and local files
+.env
+.env.*
+node_modules/
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local generated files
+dist/
+build/
+coverage/
+
+# Secrets and private runtime data
+secrets/
+private/
+uploads/
