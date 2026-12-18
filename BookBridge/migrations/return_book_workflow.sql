@@ -1,0 +1,1 @@
+ALTER TABLE book_requests ADD COLUMN IF NOT EXISTS return_status text NOT NULL DEFAULT 'none'
