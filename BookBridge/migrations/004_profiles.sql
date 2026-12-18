@@ -1,0 +1,1 @@
+CREATE TABLE profiles (user_id text PRIMARY KEY, name text NOT NULL, email text DEFAULT '', created_at timestamptz NOT NULL DEFAULT now());
